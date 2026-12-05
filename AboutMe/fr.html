@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Omar Ikne</title>
+  <meta name="description" content="Omar Ikne — chercheur postdoctoral à IMT Nord Europe : reconnaissance et génération de mouvements 3D de la main et du corps.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="alternate" hreflang="en" href="index.html">
+  <script>(function(){try{var t=localStorage.getItem('theme');}catch(e){}if(!t)t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);})();</script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#about">Omar Ikne</a>
+    <nav class="tabs" role="tablist">
+      <a href="#about" role="tab">Accueil</a>
+      <a href="#publications" role="tab">Publications</a>
+      <a href="#teaching" role="tab">Enseignement</a>
+      <a href="#activities" role="tab">Activités</a>
+      <a href="#cv" role="tab">CV</a>
+    </nav>
+    <div class="controls">
+      <a class="lang" href="index.html" hreflang="en" lang="en" title="English version">EN</a>
+      <button class="theme-toggle" type="button" aria-label="Basculer entre mode clair et mode sombre" title="Mode clair / sombre"></button>
+    </div>
+  </div>
+</header>
+
+<main class="page">
+
+  <section id="about" class="panel" role="tabpanel">
+    <div class="intro">
+      <div class="intro-text">
+        <h1>Omar Ikne</h1>
+        <p class="role">Chercheur postdoctoral · IMT Nord Europe, Lille</p>
+        <p>
+          Je suis chercheur postdoctoral à <a href="https://imt-nord-europe.fr/">IMT Nord Europe</a>,
+          dans l’équipe HIDE du <a href="https://recherche.imt-nord-europe.fr/">CERI Systèmes Numériques</a>.
+          Je travaille sur l’apprentissage profond pour le mouvement humain en 3D, surtout celui des mains :
+          reconnaître des gestes à partir de squelettes et générer des mouvements réalistes des mains et du corps à partir de texte.
+          Je participe aussi au projet Interreg <a href="https://crosstechxperience.eu/">CrossTechXperience</a>
+          sur les technologies immersives et interactives.
+        </p>
+        <p>
+          J’ai fait ma thèse à IMT Nord Europe (2022–2025) avec Hazem Wannous et Benjamin Allaert,
+          sur la reconnaissance et la génération de mouvements 3D de la main par apprentissage profond.
+          Auparavant, j’ai étudié la science des données à Centrale Lille et les mathématiques à l’UPHF.
+        </p>
+        <p class="links">
+          omar.ikne [at] imt-nord-europe.fr
+          <br>
+          <a href="https://scholar.google.com/citations?user=sbs8pg4AAAAJ">Scholar</a> /
+          <a href="https://github.com/o-ikne">GitHub</a> /
+          <a href="https://imt-nord-europe.hal.science/search/index/q/*/authIdHal_s/omar-ikne">HAL</a> /
+          <a href="https://orcid.org/0000-0002-6170-6854">ORCID</a> /
+          <a href="http://linkedin.com/in/omar-ikne-144319183">LinkedIn</a>
+        </p>
+      </div>
+      <img class="photo" src="images/profile.jpg" alt="Photo d’Omar Ikne" width="160" height="160">
+    </div>
+
+    <h2>Centres d’intérêt</h2>
+    <p class="tags">
+      <span>analyse du mouvement de la main</span><span>IA générative</span><span>interaction humain–machine</span>
+      <span>éthique de l’IA</span><span>interprétabilité de l’IA</span>
+    </p>
+
+    <h2>Actualités</h2>
+    <ul class="news">
+      <li><span class="date">2026</span><span>HandsInMotion accepté à WACV 2027.</span></li>
+      <li><span class="date">2026</span><span>Tutoriel sur les gestes de la main pour l’interaction multimodale à ACM ICMI 2026, avec M. Emporio, A. Giachetti et H. Wannous (<a href="https://o-ikne.github.io/TutorialHandsICMI26/">page</a>).</span></li>
+      <li><span class="date">mars 2026</span><span>Nous avons accueilli la première rencontre des écosystèmes de recherche du projet CTX, <a href="https://crosstechxperience.eu/researchecosystemmeeting1/">REM#1</a>, à IMT Nord Europe.</span></li>
+      <li><span class="date">janv. 2026</span><span>Début de mon postdoctorat à IMT Nord Europe.</span></li>
+      <li><span class="date">déc. 2025</span><span>Soutenance de ma thèse de doctorat.</span></li>
+      <li><span class="date">nov. 2025</span><span>eMotion-GAN publié dans Computer Vision and Image Understanding.</span></li>
+    </ul>
+  </section>
+
+  <section id="publications" class="panel" role="tabpanel">
+    <h2>Publications</h2>
+  
+    <p class="section-note">
+      Reconnaissance de gestes de la main (réseaux sur graphes, pré-entraînement auto-supervisé, reconnaissance en ligne),
+      génération de mouvements de la main et d’interactions humaines guidée par le texte avec des modèles de diffusion,
+      et, plus tôt, des travaux sur les expressions faciales.
+    </p>
+    <div class="filters" role="group" aria-label="Filtrer par thème">
+      <button class="chip active" data-filter="all">Tout</button>
+      <button class="chip" data-filter="recognition">Reconnaissance de gestes</button>
+      <button class="chip" data-filter="generation">Génération de mouvements</button>
+      <button class="chip" data-filter="faces">Expressions faciales</button>
+    </div>
+
+    <div class="pub" data-topic="generation">
+      <img src="images/pubs/handsinmotion.jpg" alt="Aperçu du jeu de données HandsInMotion">
+      <div>
+        <p class="title">HandsInMotion: Anatomy-Guided Diffusion for Text- and Body-Conditioned 3D Hand Motion Synthesis</p>
+        <p><b>Omar Ikne</b>, Hazem Wannous, Benjamin Allaert</p>
+        <p><em>WACV 2027</em> (à paraître)</p>
+        <p class="pub-links"><a href="https://o-ikne.github.io/HandsInMotion/">page du projet et jeu de données</a></p>
+        <p class="summary">Un jeu de données de 6&nbsp;610 séquences de capture de mouvement (30 participants, 84 gestes) annotées au niveau de la séquence et de la trame, et un modèle de diffusion qui maintient des longueurs d’os et des angles articulaires plausibles pendant l’entraînement.</p>
+      </div>
+    </div>
+
+    <div class="pub" data-topic="faces">
+      <img src="images/pubs/emotion-gan.jpg" alt="Chaîne de traitement d’eMotion-GAN sur des visages">
+      <div>
+        <p class="title">eMotion-GAN: A Motion-based GAN for Photorealistic and Facial Expression Preserving Frontal View Synthesis</p>
+        <p><b>Omar Ikne</b>, Benjamin Allaert, Ioan Marius Bilasco, Hazem Wannous</p>
+        <p><em>Computer Vision and Image Understanding</em>, vol. 262, 2025</p>
+        <p class="pub-links">
+          <a href="https://doi.org/10.1016/j.cviu.2025.104555">article</a> /
+          <a href="https://arxiv.org/abs/2404.09940">arXiv</a> /
+          <a href="https://github.com/o-ikne/eMotion-GAN">code</a>
+        </p>
+        <p class="summary">Frontalisation du visage dans le domaine du mouvement : le mouvement dû à la pose de la tête est filtré et seule l’expression est transférée sur un visage neutre de face. Jusqu’à +20&nbsp;% en reconnaissance d’expressions pour de fortes variations de pose.</p>
+      </div>
+    </div>
+
+    <div class="pub" data-topic="recognition">
+      <img src="images/pubs/ag-mae.jpg" alt="Architecture d’AG-MAE">
+      <div>
+        <p class="title">AG-MAE: Anatomically Guided Spatio-Temporal Masked Auto-Encoder for Online Hand Gesture Recognition</p>
+        <p><b>Omar Ikne</b>, Benjamin Allaert, Hazem Wannous</p>
+        <p><em>3DV 2025</em>, Singapour</p>
+        <p class="pub-links">
+          <a href="https://imt-nord-europe.hal.science/hal-04793721/file/3DV_2025___Omar.pdf">article</a> /
+          <a href="https://github.com/o-ikne/AG-MAE">code</a>
+        </p>
+        <p class="summary">Pré-entraînement auto-supervisé sous contraintes anatomiques, puis reconnaissance en ligne sur des flux continus (taux de détection de 91,9&nbsp;% sur SHREC’21).</p>
+      </div>
+    </div>
+
+    <div class="pub" data-topic="recognition">
+      <img src="images/pubs/skelmae.jpg" alt="Masquage et reconstruction dans SkelMAE">
+      <div>
+        <p class="title">Skeleton-based Self-Supervised Feature Extraction for Improved Dynamic Hand Gesture Recognition</p>
+        <p><b>Omar Ikne</b>, Benjamin Allaert, Hazem Wannous</p>
+        <p><em>IEEE FG 2024</em>, Istanbul</p>
+        <p class="pub-links">
+          <a href="https://imt-nord-europe.hal.science/hal-04551730/document">article</a> /
+          <a href="https://github.com/o-ikne/SkelMAE">code</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="pub" data-topic="recognition">
+      <img src="images/pubs/st-sgcn.jpg" alt="Architecture de ST-SGCN">
+      <div>
+        <p class="title">Spatio-Temporal Sparse Graph Convolution Network for Hand Gesture Recognition</p>
+        <p><b>Omar Ikne</b>, Rim Slama, Hichem Saoudi, Hazem Wannous</p>
+        <p><em>IEEE FG 2024</em>, Istanbul</p>
+        <p class="pub-links">
+          <a href="https://hal.science/hal-04574611/file/STSGCN-hal%20version.pdf">article</a> /
+          <a href="https://github.com/HichemSaoudi/ST-SGCN">code</a>
+        </p>
+      </div>
+    </div>
+
+    <h3 class="other-h">Autres</h3>
+    <ul class="plain other">
+      <li data-topic="recognition">
+        B. Veldhuijzen, R. C. Veltkamp, <b>O. Ikne</b>, B. Allaert, H. Wannous, et al.
+        SHREC 2024: Recognition of Dynamic Hand Motions Molding Clay.
+        <em>Computers &amp; Graphics</em>, vol. 123, 2024.
+        <a href="https://doi.org/10.1016/j.cag.2024.104012">article</a> /
+        <a href="https://github.com/o-ikne/skelmae-shrec24">notre participation</a>
+      </li>
+      <li data-topic="other">
+        <b>O. Ikne</b>, M. Folschette, T. Ribeiro.
+        Automatic Modeling of Dynamical Interactions Within Marine Ecosystems.
+        Poster, <em>IJCLR 2021</em>.
+        <a href="https://hal.science/hal-03347033/">résumé</a> /
+        <a href="Documents/Poster_MAIBioSem_Omar.pdf">poster</a>
+      </li>
+    </ul>
+  
+  </section>
+
+  <section id="teaching" class="panel" role="tabpanel">
+    <h2>Enseignement</h2>
+    <p>À IMT Nord Europe, de 2023 à 2026 : environ 128 heures (131 heures équivalent TD), du L1 au M2, en TD, TP, cours et projets.</p>
+    <table class="simple">
+      <thead><tr><th>Matière</th><th>Niveau</th><th>Format</th><th>Années</th></tr></thead>
+      <tbody>
+        <tr><td>Intelligent Multimedia Data Analytics<br><small>GCN, GAN et modèles de diffusion</small></td><td>M2</td><td>cours, TP, projets</td><td>2023–2026</td></tr>
+        <tr><td>3D Entertainment Technologies</td><td>M2</td><td>data challenge (étudiants de M1 et M2)</td><td>2024–2025</td></tr>
+        <tr><td>Algorithmique avancée</td><td>L2</td><td>TD</td><td>2023–2025</td></tr>
+        <tr><td>Systèmes de gestion de bases de données</td><td>L2</td><td>TD</td><td>2023–2025</td></tr>
+        <tr><td>Introduction à l’informatique</td><td>L1</td><td>TP</td><td>2024–2025</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Encadrement</h2>
+    <p>Stagiaires de Master que j’ai co-encadrés à IMT Nord Europe :</p>
+    <ul class="plain">
+      <li>Charline Huangfu (M2, 2026) — tokenisation du mouvement pour la génération guidée par le texte</li>
+      <li>Antoine Dubus (M2, 2025) — génération de mouvements de la main guidée par le texte, avec annotation automatique</li>
+      <li>Rana Rabee (M2, 2024) — génération de mouvements humains en 3D par modèles de diffusion (projet de recherche, puis stage)</li>
+      <li>Matthieu Medeng Essia (M1, 2023) — reconnaissance d’actions humaines par apprentissage profond (projet de recherche, puis stage)</li>
+      <li>Hichem Saoudi (M2, 2022) — reconnaissance dynamique de gestes de la main (article à FG 2024)</li>
+    </ul>
+    <p>J’encadre actuellement le projet d’un étudiant du Master Data Science de Centrale Lille sur l’évaluation anatomique et biomécanique des mouvements humains générés par l’IA.</p>
+
+    <h2>Challenges et hackathons</h2>
+    <ul class="news">
+      <li><span class="date">2023–26</span><span>Data challenge annuel pour les étudiants de Master de Centrale Lille et d’IMT Nord Europe, sur des sujets issus de mes recherches : reconnaissance de gestes (2023), expressions faciales (2024), génération de mouvements (2025), recherche de mouvements à partir de texte (2026). Je prépare les données, les métriques et le protocole d’évaluation, et je suis les équipes.</span></li>
+      <li><span class="date">déc. 2026</span><span>Expert-modérateur en IA générative, Hackathon #3 du projet CTX, Howest, Courtrai (<a href="https://crosstechxperience.eu/hackathon-3-2026/">évènement</a>).</span></li>
+      <li><span class="date">nov. 2026</span><span>Expert-modérateur en IA générative, Inspiration Session #3 du projet CTX, EuraCreative, Tourcoing (<a href="https://crosstechxperience.eu/inspiration-session-3-2026/">évènement</a>).</span></li>
+      <li><span class="date">2024</span><span>Encadrement d’équipes à l’IMT &amp; TUM GreenHack IT Hackathon (Télécom Paris), sur le défi d’ArianeGroup : repenser la chaîne d’approvisionnement des pièces d’Ariane 6 (<a href="https://www.imt.fr/greenhackit-2024/">évènement</a>).</span></li>
+    </ul>
+  </section>
+
+  <section id="activities" class="panel" role="tabpanel">
+    <h2>Projets</h2>
+    <p>
+      <b>CrossTechXperience (CTX)</b> — Interreg France-Wallonie-Vlaanderen, 2026–.
+      Projet transfrontalier sur les technologies immersives, interactives et le jeu vidéo.
+      Je suis responsable des rencontres entre écosystèmes de recherche : la première, <a href="https://crosstechxperience.eu/researchecosystemmeeting1/">Research Ecosystem Meeting #1 (REM#1)</a>, s’est tenue à IMT Nord Europe en mars 2026
+      (une quarantaine de chercheurs, doctorants et entreprises) ; la deuxième est prévue au CLICK en mars 2027.
+    </p>
+
+    <h2>Exposés et tutoriels</h2>
+    <ul class="news">
+      <li><span class="date">2026</span><span>Tutoriel, ACM ICMI 2026 — <a href="https://o-ikne.github.io/TutorialHandsICMI26/"><em>Using Hand Gestures for Multimodal Interactions: Foundations, Methods, and Emerging Challenges</em></a></span></li>
+      <li><span class="date">2024</span><span>Exposé invité, <a href="https://recherche.imt-nord-europe.fr/actualites/retour-sur-le-seminaire-data-analytics-artificial-intelligence/">séminaire DATA &amp; AI, IMT Nord Europe</a> — apprentissage auto-supervisé pour la reconnaissance de gestes de la main</span></li>
+      <li><span class="date">2023</span><span>Exposé invité, <a href="https://fayol.wp.imt.fr/2023/11/17/seminaire-data-analytics-artificial-intelligence/">séminaire DATA &amp; AI, IMT Atlantique</a> — modèles génératifs pour la frontalisation de visages préservant l’expression</span></li>
+    </ul>
+
+    <h2>Organisation et responsabilités collectives</h2>
+    <ul class="news">
+      <li><span class="date">2023–25</span><span>Séminaires des jeunes chercheurs, IMT Nord Europe (co-organisateur)</span></li>
+      <li><span class="date">2023–24</span><span>Représentant des doctorants, IMT Nord Europe ; à l’initiative de la journée des doctorants, que j’ai co-organisée en 2023 et 2024</span></li>
+    </ul>
+  </section>
+
+  <section id="cv" class="panel" role="tabpanel">
+    <h2>Parcours professionnel</h2>
+    <ul class="timeline">
+      <li><span class="date">2026–</span><span><b>Chercheur postdoctoral</b>, IMT Nord Europe, CERI SN (équipe HIDE)</span></li>
+      <li><span class="date">2022–2025</span><span><b>Doctorant</b>, IMT Nord Europe — encadrants H. Wannous et B. Allaert</span></li>
+      <li><span class="date">2022</span><span>Stagiaire de recherche, IMT Nord Europe — synthèse de visages préservant l’expression</span></li>
+      <li><span class="date">2021</span><span>Stagiaire de recherche, CRIStAL, Université de Lille — modèles causaux d’écosystèmes marins</span></li>
+      <li><span class="date">2020</span><span>Assistant de recherche, CHU de Lille — harmonisation d’IRM cérébrales</span></li>
+    </ul>
+
+    <h2>Formation</h2>
+    <ul class="timeline">
+      <li><span class="date">2025</span><span><b>Doctorat en informatique</b>, IMT Nord Europe — <em>Approches avancées d’apprentissage profond pour la reconnaissance et la génération des mouvements de la main en 3D</em></span></li>
+      <li><span class="date">2022</span><span><b>Master Data Science</b>, Centrale Lille – Université de Lille</span></li>
+      <li><span class="date">2020</span><span><b>Licence de mathématiques</b>, Université Polytechnique Hauts-de-France</span></li>
+      <li><span class="date">2016–18</span><span>Classes préparatoires MP, CPGE Ibn Ghazi, Rabat (Maroc)</span></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Dernière mise à jour : décembre 2026 · ⵡⵉⵏ ⴰⵢⵜ ⵢⵉⴽⵏ</p>
+  </footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

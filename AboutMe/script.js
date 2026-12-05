@@ -25,6 +25,20 @@
   show(location.hash.slice(1));
   window.addEventListener('load', function () { setTimeout(function () { window.scrollTo(0, 0); }, 0); });
 
+  // Light / dark mode (choice remembered in this browser)
+  var toggle = document.querySelector('.theme-toggle');
+  if (toggle) toggle.addEventListener('click', function () {
+    var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+
+  // Keep the current tab when switching language
+  var lang = document.querySelector('.lang');
+  if (lang) lang.addEventListener('click', function () {
+    lang.href = lang.getAttribute('href').split('#')[0] + location.hash;
+  });
+
   // Publication filter
   var chips = document.querySelectorAll('.chip');
   var items = document.querySelectorAll('#publications [data-topic]');
